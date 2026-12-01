@@ -1,0 +1,5 @@
+{
+  "description": "Awesome Scalability for AI: a curated list of AI infrastructure for scaling LLM systems: inference engines, Kubernetes serving, kernels, quantization, training frameworks, GPU orchestration, vector databases, gateways, observability, evals, guardrails and engineering blogs.",
+  "topics": ["awesome-scalability", "awesome-list", "ai-infrastructure", "llm-inference", "mlops", "llmops", "vector-database", "gpu", "kubernetes", "distributed-training", "llm-serving", "observability", "scalability"],
+  "pages": true
+}

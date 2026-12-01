@@ -1,0 +1,6 @@
+title: "Awesome Scalability for AI: A Curated List of AI Infrastructure for LLM Inference, Training, Vector Search and LLMOps"
+description: "Awesome Scalability for AI: a curated list of AI infrastructure for scaling LLM systems: inference engines, Kubernetes serving, kernels, quantization, training frameworks, GPU orchestration, vector databases, gateways, observability, evals, guardrails and engineering blogs."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
