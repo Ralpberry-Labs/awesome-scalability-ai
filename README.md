@@ -95,6 +95,7 @@ Last reviewed: December 2026
 | [MLC LLM](https://github.com/mlc-ai/mlc-llm) | Compiler-based deployment of LLMs to many backends, including phones and browsers | On-device and cross-platform deployment |
 | [ExLlamaV2](https://github.com/turboderp-org/exllamav2) | Fast inference library for consumer NVIDIA GPUs with its own quantization format | Running large quantized models on gaming GPUs |
 | [KTransformers](https://github.com/kvcache-ai/ktransformers) | Framework for hybrid CPU/GPU inference with kernel-level optimisations, aimed at large MoE models | Running very large models on limited GPU memory |
+| [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang) | SGLang add-on for model-specific speculative verification and recurrent-state replay on supported NVIDIA GPUs | Evaluating DFlash2 serving for Qwen3.8-27B on Jetson Thor or Blackwell |
 | [Open WebUI](https://github.com/open-webui/open-webui) | Self-hosted chat interface for local and remote models | A private ChatGPT-style UI on your own infrastructure |
 
 ## Distributed inference on Kubernetes
