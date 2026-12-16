@@ -281,6 +281,7 @@ Background reading: [GPTQ](https://arxiv.org/abs/2210.17323) and [AWQ](https://a
 | [Weave](https://github.com/wandb/weave) | Toolkit for tracking and evaluating LLM applications | Teams already using Weights & Biases |
 | [Evidently](https://github.com/evidentlyai/evidently) | Evaluation and monitoring for ML and LLM systems, including data drift | Monitoring data and output quality over time |
 | [OpenTelemetry Python](https://github.com/open-telemetry/opentelemetry-python) | Standard SDK for traces, metrics and logs | The foundation for vendor-neutral instrumentation |
+| [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) | Apache-2.0 SDK for collecting structured behavior measurements via the hosted NeoMundi API | You need to link an instrumented LLM execution to a verifiable record |
 
 ## Evaluation and benchmarking
 
