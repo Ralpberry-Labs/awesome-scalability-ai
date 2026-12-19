@@ -259,6 +259,7 @@ Background reading: [GPTQ](https://arxiv.org/abs/2210.17323) and [AWQ](https://a
 | [Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway) | AI traffic management on Envoy | Platform teams standardised on Envoy |
 | [Kong](https://github.com/Kong/kong) | API gateway with AI-specific plugins | Existing Kong deployments |
 | [Helicone](https://github.com/helicone/helicone) | Open-source LLM observability platform with a proxy for logging, caching and rate limiting | Observability through a proxy with minimal code changes |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | MIT-licensed, self-hosted AI API gateway and token relay in Go (Kratos) with a React console, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits and prepaid usage billing | Teams that want to self-host a gateway and issue metered API keys |
 
 ## Caching
 
